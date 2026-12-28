@@ -1,0 +1,6 @@
+{
+  "name": "GlobalWise",
+  "description": "Official GlobalWise landing page showcasing social posts, reels, Gulf jobs, local services, and daily utility tools on Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
