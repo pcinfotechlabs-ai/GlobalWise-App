@@ -1,0 +1,35 @@
+{
+  "headers": [
+    {
+      "source": "/.well-known/assetlinks.json",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/share/:path*",
+      "destination": "https://globalwise-upload.pcinfotech-labs.workers.dev/share/:path*"
+    },
+    {
+      "source": "/reel/:path*",
+      "destination": "https://globalwise-upload.pcinfotech-labs.workers.dev/reel/:path*"
+    },
+    {
+      "source": "/post/:path*",
+      "destination": "https://globalwise-upload.pcinfotech-labs.workers.dev/post/:path*"
+    }
+  ]
+}

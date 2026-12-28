@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aistudio.premiumconverter.vtxbcz",
+      "sha256_cert_fingerprints": [
+        "29:95:3C:0C:8C:87:41:D8:6D:E8:16:EC:B6:FF:C3:1D:21:E1:7F:94:63:96:6E:50:EA:FF:C1:B6:14:F4:9B:F7",
+        "9A:1A:4F:8F:CF:AF:32:05:5D:99:62:9C:D3:66:1B:87:62:5F:56:16:9C:8D:11:58:A3:9A:25:E7:EE:EE:11:88",
+        "D5:E9:18:0A:6D:6A:C8:28:24:DA:48:14:E5:D8:6B:D9:C9:33:53:85:E5:BC:AA:80:5B:18:85:D9:D1:2F:56:48"
+      ]
+    }
+  }
+]
