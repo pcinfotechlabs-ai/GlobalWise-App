@@ -460,8 +460,6 @@ export const UI_COPY = {
       hi: "लाइव करेंसी रेट, बैंक रेट तुलना, जॉब्स, लोकल सर्विसेज़ और ट्रैवल टूल्स — सीधे Play Store अपडेट के साथ।",
     },
     primaryBtn: { en: "Get on Google Play", hi: "Google Play से डाउनलोड करें" },
-    copyBtn: { en: "Copy Play Store link", hi: "ऐप लिंक कॉपी करें" },
-    copiedBtn: { en: "Link copied", hi: "लिंक कॉपी हो गया" },
   },
   faq: {
     kicker: { en: "Common Questions", hi: "आम सवाल" },

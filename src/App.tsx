@@ -3,7 +3,6 @@ import {
   ArrowRight,
   Check,
   ChevronDown,
-  Copy,
   Maximize2,
   Smartphone,
 } from "lucide-react";
@@ -131,7 +130,6 @@ export default function App() {
   const [galleryCategory, setGalleryCategory] = useState<GalleryCategory>("all");
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [openFaqIndex, setOpenFaqIndex] = useState<number>(0);
-  const [copiedPlayLink, setCopiedPlayLink] = useState(false);
   const [activeLegalDoc, setActiveLegalDoc] = useState<LegalDocKey | null>(null);
   const [spotlightFailed, setSpotlightFailed] = useState(false);
 
@@ -150,27 +148,6 @@ export default function App() {
   const nineSixteenPosters = filteredPosters.filter(
     (item) => item.ratio === "9:16"
   );
-
-  const handleCopyPlayLink = async () => {
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(PLAY_STORE_URL);
-      } else {
-        const textArea = document.createElement("textarea");
-        textArea.value = PLAY_STORE_URL;
-        textArea.style.position = "fixed";
-        textArea.style.opacity = "0";
-        document.body.appendChild(textArea);
-        textArea.select();
-        document.execCommand("copy");
-        document.body.removeChild(textArea);
-      }
-      setCopiedPlayLink(true);
-      window.setTimeout(() => setCopiedPlayLink(false), 2400);
-    } catch {
-      setCopiedPlayLink(false);
-    }
-  };
 
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col">
@@ -640,25 +617,6 @@ export default function App() {
                   <GooglePlayMark className="w-4 h-4" />
                   <span>{UI_COPY.downloadBand.primaryBtn[language]}</span>
                 </a>
-
-                <button
-                  type="button"
-                  id="copy-play-link-btn"
-                  onClick={handleCopyPlayLink}
-                  className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl border border-white/35 hover:bg-white/10 text-white text-sm font-medium transition-colors whitespace-nowrap shrink-0 min-h-[48px] cursor-pointer"
-                >
-                  {copiedPlayLink ? (
-                    <>
-                      <Check className="w-4 h-4" aria-hidden="true" />
-                      <span>{UI_COPY.downloadBand.copiedBtn[language]}</span>
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="w-4 h-4" aria-hidden="true" />
-                      <span>{UI_COPY.downloadBand.copyBtn[language]}</span>
-                    </>
-                  )}
-                </button>
               </div>
             </div>
           </div>

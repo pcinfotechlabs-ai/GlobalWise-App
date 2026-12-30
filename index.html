@@ -10,39 +10,42 @@
     />
     <meta name="robots" content="index, follow" />
     <meta name="author" content="ApexpcFin" />
-    <meta name="theme-color" content="#0066FF" />
-    <link rel="canonical" href="https://www.globalwise.app/" />
+    <meta name="theme-color" content="#005AFF" />
+    <link rel="canonical" href="https://globalwise.app/" />
 
-    <!-- OpenGraph Social Card -->
+    <!-- Favicons for Google Search & All Browsers (exact multiples of 48px included) -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- OpenGraph Social Card (WhatsApp, Facebook, LinkedIn, Telegram) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="GlobalWise" />
-    <meta property="og:url" content="https://www.globalwise.app/" />
+    <meta property="og:url" content="https://globalwise.app/" />
     <meta property="og:title" content="GlobalWise – Rates, Jobs, Services &amp; Community App" />
     <meta
       property="og:description"
       content="Compare live currency rates for 160+ currencies, track gold prices, browse Gulf jobs and local services, and check visa rules with GlobalWise on Android."
     />
-    <meta
-      property="og:image"
-      content="https://www.globalwise.app/assets/aistudio/Messenger_creation_257804681_559cdd0e.png"
-    />
+    <meta property="og:image" content="https://globalwise.app/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://globalwise.app/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="GlobalWise official app logo" />
 
     <!-- Twitter / X Card -->
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="GlobalWise – Rates, Jobs, Services &amp; Community App" />
     <meta
       name="twitter:description"
       content="Compare live currency rates for 160+ currencies, track gold prices, browse Gulf jobs and local services, and check visa rules with GlobalWise on Android."
     />
-    <meta
-      name="twitter:image"
-      content="https://www.globalwise.app/assets/aistudio/Messenger_creation_257804681_559cdd0e.png"
-    />
-
-    <!-- Favicon / App Icon -->
-    <link rel="icon" type="image/png" href="/assets/aistudio/Messenger_creation_257804681_559cdd0e.png" />
-    <link rel="apple-touch-icon" href="/assets/aistudio/Messenger_creation_257804681_559cdd0e.png" />
+    <meta name="twitter:image" content="https://globalwise.app/og-image.jpg" />
 
     <!-- Google Fonts: Outfit (display) + Plus Jakarta Sans (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -53,35 +56,52 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "GlobalWise",
-        "alternateName": "Global Wise",
-        "url": "https://www.globalwise.app/",
-        "downloadUrl": "https://play.google.com/store/apps/details?id=com.aistudio.premiumconverter.vtxbcz",
-        "installUrl": "https://play.google.com/store/apps/details?id=com.aistudio.premiumconverter.vtxbcz",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "Android",
-        "description": "Compare live currency rates for 160+ currencies, track gold prices, browse Gulf jobs and local services, share community posts and reels, and check passport and visa rules with GlobalWise on Android.",
-        "image": "https://www.globalwise.app/assets/aistudio/Messenger_creation_257804681_559cdd0e.png",
-        "screenshot": [
-          "https://www.globalwise.app/assets/playstore/screen_1.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_5.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_8.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_4.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_7.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_3.jpg",
-          "https://www.globalwise.app/assets/playstore/screen_6.jpg"
-        ],
-        "author": {
-          "@type": "Organization",
-          "name": "ApexpcFin",
-          "email": "pcinfotech.labs@gmail.com"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "USD"
-        }
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "GlobalWise",
+            "alternateName": ["Global Wise", "globalwise.app"],
+            "url": "https://globalwise.app/"
+          },
+          {
+            "@type": "Organization",
+            "name": "GlobalWise",
+            "url": "https://globalwise.app/",
+            "logo": "https://globalwise.app/logo.png",
+            "email": "pcinfotech.labs@gmail.com"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "GlobalWise",
+            "alternateName": "Global Wise",
+            "url": "https://globalwise.app/",
+            "downloadUrl": "https://play.google.com/store/apps/details?id=com.aistudio.premiumconverter.vtxbcz",
+            "installUrl": "https://play.google.com/store/apps/details?id=com.aistudio.premiumconverter.vtxbcz",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Android",
+            "description": "Compare live currency rates for 160+ currencies, track gold prices, browse Gulf jobs and local services, share community posts and reels, and check passport and visa rules with GlobalWise on Android.",
+            "image": "https://globalwise.app/logo.png",
+            "screenshot": [
+              "https://globalwise.app/assets/playstore/screen_1.jpg",
+              "https://globalwise.app/assets/playstore/screen_5.jpg",
+              "https://globalwise.app/assets/playstore/screen_8.jpg",
+              "https://globalwise.app/assets/playstore/screen_4.jpg",
+              "https://globalwise.app/assets/playstore/screen_7.jpg",
+              "https://globalwise.app/assets/playstore/screen_3.jpg",
+              "https://globalwise.app/assets/playstore/screen_6.jpg"
+            ],
+            "author": {
+              "@type": "Organization",
+              "name": "ApexpcFin",
+              "email": "pcinfotech.labs@gmail.com"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        ]
       }
     </script>
   </head>
